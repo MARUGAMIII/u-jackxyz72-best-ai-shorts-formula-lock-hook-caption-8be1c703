@@ -1,0 +1,1 @@
+HOOK0-2s:06:00alarm+balance up;'I slept,AI farmed.'loop:how much? CAP word-by-word Anton64 low,hl=yellow#s/red=risk. BEATS:02:00claim/03:30swap/05:00stake;13-18FAIL rehook>fix;24-28balance;28-30'Tomorrow2x?' TOOLS:GPT>ElevenLabs1.1x>Runway9:16>CapCut. Daily:same locks,new#s/fail.
